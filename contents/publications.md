@@ -1,6 +1,6 @@
 #### Submitted
 
-- 
+- <strong>Y. Lin</strong>, Z. Ba, P. Cheng, X. Yang, Z. Wang and Z. Qin. [[Paper]]() [[Code]]()
 
 #### Published
 
