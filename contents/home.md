@@ -1,6 +1,5 @@
 
-
-[![LYP-leo](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/LYP-leo)
+[![LYP-leo](https://img.shields.io/badge/LYP-leo-github-blue?logo=github)](https://github.com/LYP-leo)
 
 I am currently studying Cyberspace Security (CSE) at Zhejiang University (ZJU).
 
