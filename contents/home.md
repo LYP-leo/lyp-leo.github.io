@@ -10,7 +10,7 @@ Email: yipenglin@zju.edu.cn
 
 #### Education
 
-B.E., Information Security, Huazhong University Of Science And Technology (HUST), 2021—2025.
+B.E., Information Security, Huazhong University of Science and Technology (HUST), 2021—2025.
 
 #### Research Interests
 
